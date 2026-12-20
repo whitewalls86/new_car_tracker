@@ -90,7 +90,7 @@ UNOWNED_IMAGE_LEDGER: tuple[str, ...] = (
     "dpage/pgadmin4",
     "flyway/flyway:10-alpine",
     "ghcr.io/flaresolverr/flaresolverr:v3.4.6",
-    "ghcr.io/germondai/trawl@sha256:86b1fdf26cfeebd996eeedaeb774002434f4cf8d02e5486f8a8173373c4d6e9b",
+    "ghcr.io/germondai/trawl@sha256:00a6f2e8f8c566b437ce78f2df3ee0d29f01ba10a88df7e80474101e33969562",
     "grafana/grafana:11.6.1",
     "grafana/loki:2.9.8",
     "grafana/promtail:3.5.8",
