@@ -119,7 +119,7 @@ on-demand       cartracker-dbt:latest
 on-demand       cartracker-dbt_test:latest
 on-demand       cartracker-lakehouse:latest
 aux-paused      cartracker-mlflow:latest
-profile-running ghcr.io/germondai/trawl@sha256:86b1fdf26cfeebd996eeedaeb774002434f4cf8d02e5486f8a8173373c4d6e9b
+profile-running ghcr.io/germondai/trawl@sha256:00a6f2e8f8c566b437ce78f2df3ee0d29f01ba10a88df7e80474101e33969562
 aux-paused      quay.io/lakekeeper/catalog:v0.13.1
 profile-running redis:7-alpine
 ```
